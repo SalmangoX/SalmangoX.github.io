@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-06",
+  "updated": "2026-12-25",
   "apps": {
     "cadence": {
       "name": "节律 Cadence",
@@ -30,7 +30,7 @@
     },
     "ledger": {
       "name": "月账本",
-      "version": "0.24",
+      "version": "0.25",
       "page": "https://salmangox.github.io/ledger.html",
       "web": {
         "url": "https://salmangox.github.io/ledger/"

@@ -196,11 +196,11 @@
     '装到主屏幕，没网也能记': ['裝到主畫面，沒網路也能記', 'Add it to your home screen and log without a connection', 'Sur l’écran d’accueil, notez même sans connexion', 'ホーム画面に追加すれば圏外でも記録'],
     '数据只在你手里': ['資料只在你手裡', 'Your data stays with you', 'Vos données restent chez vous', 'データは手元だけ'],
     '没有服务器；可选加密同步到你自己的 GitHub，换手机前导出备份': ['沒有伺服器；可選加密同步到你自己的 GitHub，換手機前匯出備份', 'No server. Optionally sync, encrypted, to your own GitHub, and export a backup before switching phones', 'Aucun serveur. Synchronisation chiffrée facultative vers votre propre GitHub ; exportez une sauvegarde avant de changer de téléphone', 'サーバーなし。自分の GitHub への暗号化同期も選べます。機種変更前はバックアップを書き出し'],
-    '浅色 / 深色 / 跟随系统；简体中文、繁體中文、English、日本語。当前为 0.24 测试版，功能和数据格式仍可能调整。':
-      ['淺色 / 深色 / 跟隨系統；简体中文、繁體中文、English、日本語。目前為 0.24 測試版，功能和資料格式仍可能調整。',
-       'Light, dark or system appearance; 简体中文, 繁體中文, English, 日本語 (no French yet). This is the 0.24 beta: features and the data format may still change.',
-       'Apparence claire, sombre ou système ; 简体中文, 繁體中文, English, 日本語 (pas encore en français). Version bêta 0.24 : fonctions et format des données peuvent encore évoluer.',
-       'ライト / ダーク / システム。简体中文・繁體中文・English・日本語。現在は 0.24 ベータ版で、機能やデータ形式は変わる可能性があります。'],
+    '浅色 / 深色 / 跟随系统；简体中文、繁體中文、English、日本語。当前为 0.25 测试版，功能和数据格式仍可能调整。':
+      ['淺色 / 深色 / 跟隨系統；简体中文、繁體中文、English、日本語。目前為 0.25 測試版，功能和資料格式仍可能調整。',
+       'Light, dark or system appearance; 简体中文, 繁體中文, English, 日本語 (no French yet). This is the 0.25 beta: features and the data format may still change.',
+       'Apparence claire, sombre ou système ; 简体中文, 繁體中文, English, 日本語 (pas encore en français). Version bêta 0.25 : fonctions et format des données peuvent encore évoluer.',
+       'ライト / ダーク / システム。简体中文・繁體中文・English・日本語。現在は 0.25 ベータ版で、機能やデータ形式は変わる可能性があります。'],
     '装到主屏幕': ['裝到主畫面', 'Add to your home screen', 'Ajouter à l’écran d’accueil', 'ホーム画面に追加'],
     '月账本是网页 App，不用去应用商店；装好后从主屏幕图标打开，没有网络也能用。':
       ['月帳本是網頁 App，不用去 App Store；裝好後從主畫面圖示打開，沒有網路也能用。',
@@ -216,7 +216,7 @@
     'Safari 或 Chrome': ['Safari 或 Chrome', 'Safari or Chrome', 'Safari ou Chrome', 'Safari または Chrome'],
     'Chrome 或 Edge': ['Chrome 或 Edge', 'Chrome or Edge', 'Chrome ou Edge', 'Chrome または Edge'],
     'Safari、Chrome 或 Edge': ['Safari、Chrome 或 Edge', 'Safari, Chrome or Edge', 'Safari, Chrome ou Edge', 'Safari・Chrome・Edge'],
-    '0.24 测试版': ['0.24 測試版', '0.24 beta', 'bêta 0.24', '0.24 ベータ版'],
+    '0.25 测试版': ['0.25 測試版', '0.25 beta', 'bêta 0.25', '0.25 ベータ版'],
     '在 Safari 里打开月账本，按 App 里的图文引导添加到主屏幕，像普通 App 一样从桌面打开。':
       ['在 Safari 裡打開月帳本，按 App 裡的圖文引導加入主畫面，像一般 App 一樣從桌面打開。',
        'Open Monthly Ledger in Safari and follow the illustrated guide in the app to add it to your home screen. Then open it like any other app.',
